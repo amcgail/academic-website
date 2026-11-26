@@ -56,16 +56,16 @@ enableGitInfo = true
 
   # Your details.
   name = "Alec McGail"
-  role = "PhD student in Sociology"
+  role = "Sociologist & builder"
 
   # Organizations/Affiliations.
   #   Separate multiple entries with a comma, using the form: `[ {name="Org1", url=""}, {name="Org2", url=""} ]`.
-  organizations = [ {name="Cornell University", url="http://sociology.cornell.edu/"} ]
+  organizations = [ {name="Cornell University", url="http://sociology.cornell.edu/"}, {name="diplomatica.ai", url="https://diplomatica.ai/"} ]
 
   gravatar = false  # Get your avatar from Gravatar.com? (true/false)
-  avatar = "portrait2.jpg"  # Specify an avatar image (in `static/img/` folder) or delete value to disable avatar.
+  avatar = "portrait.jpg"  # Specify an avatar image (in `static/img/` folder) or delete value to disable avatar.
   email = "am2873@cornell.edu"
-  address = "Uris Hall, Room 333, Ithaca NY 14853"
+  address = ""
   #office_hours = "Monday 10:00 to 13:00 or email for appointment"
   # phone = "937 216 5183"
   # skype = "echo123"

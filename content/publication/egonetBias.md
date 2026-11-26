@@ -42,7 +42,7 @@ projects = []
 tags = []
 
 # Links (optional).
-url_pdf = "https://www-cambridge-org.proxy.library.cornell.edu/core/journals/network-science/article/egonets-as-systematically-biased-windows-on-society/91558F85EC22ABE1A092AC8CD3A959FE/share/f154148cad07872766a658b0bc81b50ebb2206ee"
+url_pdf = "https://doi.org/10.1017/nws.2020.5"
 url_preprint = ""
 url_code = ""
 url_dataset = ""

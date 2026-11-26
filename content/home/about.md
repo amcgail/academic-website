@@ -10,38 +10,30 @@ weight = 5
 # List your academic interests.
 [interests]
   interests = [
-    "NLP for the sociological study of science",
-    "Evolution of language and culture",
-    "Agent-based modeling as a tool for theorizing about human behavior",
-    "Citation networks and mapping the history of knowledge"
+    "Social networks and computational social science",
+    "Citation networks and mapping the history of knowledge",
+    "AI tools for research discovery",
+    "Agent-based modeling as a tool for theorizing about human behavior"
   ]
 
 # List your qualifications (such as academic degrees).
 [[education.courses]]
-  course = "PhD Student in Sociology"
+  course = "PhD in Sociology"
   institution = "Cornell University"
-  year = 2022
+  year = 2023
 
 [[education.courses]]
   course = "B.S. in Mathematics and Physics"
   institution = "Purdue University"
   year = 2014
-
-#[[education.courses]]
-#  course = "BSc in Artificial Intelligence"
-#  institution = "Massachusetts Institute of Technology"
-#  year = 2008
  
 +++
 
 # Biography
 
-*I'm a computational sociologist*.
-  I studied probability theory and physics in undergrad,
-  am addicted to programming,
-  and am now learning what I can about social theory.
+I'm a sociologist and builder working at the intersection of social networks,
+computational social science, and AI. I founded
+[diplomatica.ai](https://diplomatica.ai/) and built
+[The Knowledge Cosmos](https://theknowledgecosmos.com/).
 
-For more, see my [personal website](http://www.alecmcgail.com/)
-
-[//]: # (- Language and communication)
-[//]: # ( - Structures of meaning)
+For more, see my [personal website](https://www.alecmcgail.com/).
