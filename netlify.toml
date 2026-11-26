@@ -19,3 +19,10 @@
   HUGO_VERSION_DOWNLOAD = "0.43"
   HUGO_ENV = "production"
   HUGO_ENABLEGITINFO = "true"
+
+# Force is required: without it, existing Hugo pages (e.g. /index.html) shadow the rule.
+[[redirects]]
+  from = "/*"
+  to = "https://www.alecmcgail.com/academics.html"
+  status = 302
+  force = true
